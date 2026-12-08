@@ -1,6 +1,6 @@
 {
   "name": "@pal-lang/lang-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PAL language adapter for TypeScript and JavaScript, with vitest and jest test units.",
   "license": "Apache-2.0",
   "keywords": [
@@ -69,8 +69,8 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "@pal-lang/cli": "0.1.0",
-    "@pal-lang/sdk": "0.1.0",
+    "@pal-lang/cli": "0.1.1",
+    "@pal-lang/sdk": "0.1.1",
     "tree-sitter-typescript": "0.23.2",
     "typescript": "^7.0.2"
   }
